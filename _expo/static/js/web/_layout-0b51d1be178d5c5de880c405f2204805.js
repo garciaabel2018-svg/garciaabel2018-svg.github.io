@@ -1,0 +1,2 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]);r(d[1]);var n=r(d[2]);function u(){return(0,n.jsx)(t.Stack,{screenOptions:{headerShown:!1}})}},757,[780,779,6]);
+__d(function(g,r,i,a,m,e,d){"use strict";(0,r(d[0]).prepareZXingModule)({overrides:{locateFile:(s,n)=>s.endsWith('.wasm')?'/zxing_reader.wasm':n+s}})},779,[781]);
